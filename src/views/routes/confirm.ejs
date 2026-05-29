@@ -46,6 +46,22 @@
                 </div>
 
                 <div class="detail-card">
+                    <div class="detail-icon">💵</div>
+                    <div class="detail-content">
+                        <span class="detail-label">Price per Ticket</span>
+                        <span class="detail-value">$<%= Number(confirmation.ticketPrice || 0).toFixed(2) %></span>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <div class="detail-icon">💳</div>
+                    <div class="detail-content">
+                        <span class="detail-label">Total Amount</span>
+                        <span class="detail-value">$<%= Number(confirmation.totalAmount || 0).toFixed(2) %></span>
+                    </div>
+                </div>
+
+                <div class="detail-card">
                     <div class="detail-icon">🕐</div>
                     <div class="detail-content">
                         <span class="detail-label">Booked On</span>

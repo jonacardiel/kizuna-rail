@@ -406,7 +406,30 @@ article.confirmation-page {
 }
 
 @media print {
+    header,
+    footer,
+    nav,
+    #mobile-menu-toggle,
+    label[for='mobile-menu-toggle'] {
+        display: none !important;
+    }
+
+    body {
+        background: white;
+    }
+
+    main.content-grid {
+        display: block;
+        padding: 0;
+    }
+
     article.confirmation-page {
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+
+        .next-steps,
+        .important-info,
         .confirmation-actions {
             display: none;
         }
@@ -414,6 +437,13 @@ article.confirmation-page {
         .confirmation-header {
             background-color: white;
             border: 2px solid var(--clr-primary);
+            margin-bottom: var(--space-lg);
+            page-break-inside: avoid;
+        }
+
+        .passenger-info-card,
+        .detail-card {
+            page-break-inside: avoid;
         }
     }
 }

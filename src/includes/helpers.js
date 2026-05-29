@@ -26,4 +26,14 @@ const yenToUsd = (yen) => {
     return yen * exchangeRate;
 };
 
-export { generateConfirmationCode, kmToMiles, yenToUsd };
+/**
+ * Converts a month number (1-12) to a three-letter month abbreviation.
+ * @param {number} monthNumber - The month number to convert.
+ * @returns {string} The three-letter month abbreviation.
+ */
+const monthNumberToAbbrev = (monthNumber) => {
+    const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    return monthNames[Number(monthNumber) - 1] || '';
+};
+
+export { generateConfirmationCode, kmToMiles, yenToUsd, monthNumberToAbbrev };
